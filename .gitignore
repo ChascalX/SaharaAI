@@ -1,0 +1,50 @@
+# Secrets & environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local runtime storage (SQLite DB & user uploaded images)
+backend/wheat_ai.db
+backend/uploads/
+
+# Large datasets, archives & unrelated local folders
+datasets/
+ip102_v1.1-002/
+*.tar
+*.zip
+oracleJdk-27/
+Module-1-20261013/
+Module-2-20261013/
+*.pdf
+*.docx
+*.pptx
+6efbe770-101c-4205-a80c-0c32ee6c8eab.png
+
+# Unused / oversized weights & training batch previews
+/models/
+/pest_model/
+/weights/
+/yolo11s.pt
+/yolo11s-cls.pt
+runs/efficientnet_b3/
+runs/detect/
+runs/classify/val/
+runs/classify/val-2/
+runs/classify/val-3/
+runs/classify/wheat_diseases/
+runs/classify/wheat_pest_disease_yolo11s_cls/
+runs/classify/wheat_pest_disease_yolo11s_cls-2/
+runs/classify/wheat_pest_disease_yolo11s_cls-3/weights/last.pt
+runs/classify/wheat_pest_disease_yolo11s_cls-3/train_batch*.jpg
+runs/classify/wheat_pest_disease_yolo11s_cls-3/val_batch*.jpg

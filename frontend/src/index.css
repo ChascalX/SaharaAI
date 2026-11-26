@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --forest-900: #0f2f21;
+    --forest-800: #143d2b;
+    --forest-700: #1d563c;
+    --agri-600: #2d7a4f;
+    --agri-500: #3a9260;
+    --wheat-500: #c99a2e;
+    --wheat-100: #fbf5e3;
+    --bg-canvas: #f4f8f5;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-canvas);
+    color: #1c2a22;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.card-surface {
+  background: #ffffff;
+  border: 1px solid #e1ebe4;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(20, 61, 43, 0.04), 0 8px 24px -12px rgba(20, 61, 43, 0.08);
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.25s ease-out both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
